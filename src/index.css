@@ -1,0 +1,45 @@
+:root {
+  --bg0: #070a12;
+  --bg1: #0b1020;
+  --panel: rgba(255, 255, 255, 0.06);
+  --panel2: rgba(255, 255, 255, 0.08);
+  --border: rgba(255, 255, 255, 0.12);
+  --text: rgba(255, 255, 255, 0.78);
+  --text-strong: rgba(255, 255, 255, 0.92);
+  --muted: rgba(255, 255, 255, 0.55);
+  --shadow: rgba(0, 0, 0, 0.5) 0 18px 50px -20px;
+  --accent: #7c3aed;
+  --accent2: #22d3ee;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  color-scheme: dark;
+  font: 16px/1.4 var(--sans);
+  color: var(--text);
+  background: radial-gradient(1200px 800px at 30% -10%, rgba(124, 58, 237, 0.35), transparent 55%),
+    radial-gradient(900px 600px at 85% 10%, rgba(34, 211, 238, 0.25), transparent 55%),
+    linear-gradient(180deg, var(--bg1), var(--bg0));
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100%;
+}
